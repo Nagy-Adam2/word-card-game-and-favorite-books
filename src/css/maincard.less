@@ -1,0 +1,31 @@
+.MainCard {
+  text-align: center;
+  font-family: sans-serif;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px; // Space between cards
+}
+
+.flash-card {
+  font-size: 24;
+  line-height: 72px;
+  width: 206px;
+  width: 100%; // Full width on mobile
+  border: 1px solid black;
+  margin: 8px;
+  cursor: pointer;
+  user-select: none;
+
+  // Tablet and larger screens
+  @media (min-width: 768px) {
+    width: 206px;
+  }
+
+  &.front {
+    background-color: #c8c8c8;
+  }
+  &.back {
+    background-color: #e8eed1;
+  }
+}

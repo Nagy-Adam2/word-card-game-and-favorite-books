@@ -1,0 +1,71 @@
+@alignCenter: center;
+@fourRem: 4rem;
+.Book {
+  text-align: @alignCenter;
+  font-family: sans-serif;
+}
+
+.List {
+  list-style: none;
+  display: block; // Changed to block for mobile stacking
+  max-width: 60rem;
+  margin: 0.1rem auto;
+  border: 0.1rem solid #000000;
+  padding: 1rem;
+
+  // Tablet and larger screens
+  @media (min-width: 768px) {
+    display: flex;
+    align-items: @alignCenter;
+    justify-content: space-between;
+  }
+
+  &-header {
+    display: flex;
+    align-items: @alignCenter;
+    h2 {
+      color: #252424;
+    }
+  }
+  &-img {
+    width: @fourRem;
+    height: @fourRem;
+    border-radius: 100%;
+    margin-right: 0.5rem;
+  }
+  &-note {
+    width: 100%; // Full width on mobile
+    text-align: left;
+    margin-top: 0.5rem; // Space between header and note on mobile
+    @media (min-width: 768px) {
+      width: 30%;
+      margin-top: 0;
+    }
+  }
+}
+
+.Unordered-list-padding-left {
+  padding-left: 0px;
+}
+
+.AddToList {
+  display: flex;
+  flex-direction: column;
+  margin: 1rem auto; // Increased margin
+  @media (min-width: 992px) {
+    width: 30rem;
+  }
+  &-input {
+    padding: 0.5rem;
+    font-size: 1rem;
+    margin: 0.3rem 0rem;
+  }
+  &-btn {
+    padding: 0.5rem;
+    cursor: pointer;
+    background-color: #0b5468;
+    font-weight: 700;
+    color: white;
+    border: none;
+  }
+}

@@ -1,0 +1,32 @@
+.main_footer {
+  width: 100%;
+  padding: 1rem 0;
+  background-color: #16796f;
+  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.15);
+}
+
+div.footer_flex {
+  display: flex;
+  flex-direction: column; // Mobile: stack items vertically
+  align-items: center;
+
+  // Tablet and larger screens
+  @media (min-width: 768px) {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+}
+
+.footer-item {
+  padding: 0.5rem 1rem; // Adjusted padding
+}
+
+.footer-link {
+  font-weight: 500;
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.2s ease-in-out;
+  &:hover {
+    color: #363636;
+  }
+}

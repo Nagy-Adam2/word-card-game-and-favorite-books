@@ -1,0 +1,41 @@
+/**
+ * grid.less
+ * This file defines the main layout grid for the application using a mobile-first approach.
+ */
+.main-container {
+  display: grid;
+  grid-template-areas: "main";
+  grid-template-columns: 1fr;
+  grid-gap: 1em;
+  padding: 0 1em; // Add some horizontal padding for mobile
+  margin: 0 auto; // Center the container
+  // Use clamp for fluid width between a min and max value.
+  // It will be 90% of the viewport width, but not smaller than 320px
+  // and not larger than 1400px (your original max-width).
+  width: clamp(320px, 90vw, 1400px);
+}
+
+.main {
+  grid-area: main;
+}
+
+// Tablet and larger screens
+@media (min-width: 768px) {
+  .main-container {
+    grid-template-columns: 1fr; // Keep single column layout for tablets or adjust as needed
+    grid-gap: 1.5em;
+    padding: 0 2em;
+  }
+}
+
+// Desktop and larger screens
+@media (min-width: 992px) {
+  .main-container {
+    grid-gap: 2em;
+  }
+}
+
+// Utility class to add a standard top margin to main content containers.
+.MarginTop {
+  margin-top: 2.4rem;
+}
